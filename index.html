@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLORES</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,500;1,900&display=swap');
+        
+        * {
+            font-family: 'Poppins', cursive;
+        }
+        
+        body {
+            color: azure;
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background-color: black;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        
+        .greetings {
+            font-size: 6rem;
+            font-weight: 900;
+            margin: 10px 0;
+        }
+        
+        .greetings > span {
+            animation: glow 2.5s ease-in-out infinite;
+        }
+        
+        @keyframes glow {
+            0%, 100% {
+                color: #fff;
+                text-shadow: 0 0 12px #00fff7, 0 0 50px #00fff7, 0 0 100px #00fff7;
+            }
+            10%, 90% {
+                color: #dca7dc;
+                text-shadow: none;
+            }
+        }
+        
+        .greetings > span:nth-child(2) {
+            animation-delay: .2s;
+        }
+        
+        .greetings > span:nth-child(3) {
+            animation-delay: .4s;
+        }
+        
+        .greetings > span:nth-child(4) {
+            animation-delay: .6s;
+        }
+        
+        .greetings > span:nth-child(5) {
+            animation-delay: .8s;
+        }
+        
+        .greetings > span:nth-child(6) {
+            animation-delay: 1s;
+        }
+        
+        .greetings > span:nth-child(7) {
+            animation-delay: 1.2s;
+        }
+        
+        .greetings > span:nth-child(8) {
+            animation-delay: 1.4s;
+        }
+        
+        .greetings > span:nth-child(9) {
+            animation-delay: 1.6s;
+        }
+        
+        .greetings > span:nth-child(10) {
+            animation-delay: 1.8s;
+        }
+        
+        /* Spasi antara kata */
+        .word-space {
+            display: inline-block;
+            
+        }
+        
+        .description {
+            font-size: 1.5rem;
+            margin: 30px 0 20px 0;
+            color: #f7c2be;
+        }
+        
+        .button button {
+            background-color: rgba(154, 240, 239, 0.997);
+            border: none;
+            padding: 10px 20px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 20px;
+            transition: background-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        
+        .button button a {
+            text-decoration: none;
+            color: #111;
+        }
+        
+        .button button:hover {
+            background-color: rgb(0, 251, 255);
+            box-shadow: 0 0 10px rgb(241, 159, 237), 0 0 20px rgb(237, 156, 244), 0 0 30px rgb(247, 0, 255);
+        }
+        
+        @media screen and (max-width: 574px) {
+            .greetings {
+                font-size: 3rem;
+                font-weight: 500;
+            }
+            
+            .word-space {
+                width: 1.5rem;
+            }
+            
+            .description {
+                font-size: 1rem;
+            }
+            
+            .button button {
+                font-size: 14px;
+                padding: 8px 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="greetings">
+        <span>M</span>
+        <span>A</span>
+        <span>K</span>
+        <span>A</span>
+        <span>S</span>
+        <span>I</span>
+        <span>H</span>
+    </div>
+    
+    <div class="greetings">
+        <span>U</span>
+        <span>D</span>
+        <span>A</span>
+        <span>H</span>
+        <div class="word-space"></div>
+        <span>M</span>
+        <span>A</span>
+        <span>M</span>
+        <span>P</span>
+        <span>I</span>
+        <span>R</span>
+    </div>
+
+    <div class="greetings">
+        <span>K</span>
+        <span>E</span>
+        <span class="word-space"></span>
+        <span>W</span>
+        <span>E</span>
+        <span>B</span>
+        <span class="word-space"></span>
+        <span>I</span>
+        <span>N</span>
+        <span>I</span>
+    </div>
+    
+    <div class="description">
+        <span>aku punya sesuatu buat kamu Far</span>
+    </div>
+    
+    <div class="button">
+        <button>
+            <a href="FLORES.html">Klik ini</a>
+        </button>
+    </div>
+</body>
+</html>
